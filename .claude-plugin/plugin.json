@@ -1,0 +1,12 @@
+{
+  "name": "dev-writing",
+  "description": "開発で書く日本語の文章を、構成（前提・実物・要るものだけ）と文（yomiyasu）の 2 段で書く・直すスキル",
+  "version": "0.1.0",
+  "skills": "./skills/",
+  "author": {
+    "name": "cb-21-kenta-miyamoto"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/cb-21-kenta-miyamoto/dev-writing",
+  "repository": "https://github.com/cb-21-kenta-miyamoto/dev-writing"
+}
